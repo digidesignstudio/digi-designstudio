@@ -92,7 +92,15 @@ nav {
 /* HERO */
 
 .hero {
-  padding: 105px 0 85px;
+  padding: 48px 0 72px;
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.hero-content {
+  min-width: 0;
 }
 
 .hero-label {
@@ -100,15 +108,15 @@ nav {
   letter-spacing: 3px;
   color: var(--taupe);
   text-transform: uppercase;
-  margin-bottom: 22px;
+  margin-bottom: 16px;
 }
 
 .hero h1 {
   font-family: 'Playfair Display', serif;
-  font-size: clamp(45px, 7vw, 82px);
+  font-size: clamp(45px, 5.5vw, 72px);
   line-height: 1.12;
   font-weight: 500;
-  max-width: 850px;
+  max-width: 650px;
 }
 
 .hero h1 span {
@@ -119,14 +127,14 @@ nav {
 .hero-description {
   color: var(--muted);
   max-width: 500px;
-  margin-top: 25px;
+  margin-top: 20px;
   font-size: 15px;
 }
 
 .hero-actions {
   display: flex;
   gap: 14px;
-  margin-top: 32px;
+  margin-top: 28px;
   flex-wrap: wrap;
 }
 
@@ -159,13 +167,15 @@ nav {
 }
 
 .hero-image {
-  margin-top: 65px;
-  height: 430px;
+  margin-top: 0;
+  height: 440px;
   overflow: hidden;
+  border-radius: 2px;
 }
 
 .hero-image img {
   height: 100%;
+  width: 100%;
   transition: transform .8s;
 }
 
@@ -449,7 +459,9 @@ footer {
   }
 
   .hero {
-    padding: 75px 0 55px;
+    padding: 42px 0 55px;
+    grid-template-columns: 1fr;
+    gap: 28px;
   }
 
   .hero h1 {
@@ -457,8 +469,8 @@ footer {
   }
 
   .hero-image {
-    height: 260px;
-    margin-top: 45px;
+    height: 300px;
+    margin-top: 0;
   }
 
   section {
@@ -523,26 +535,30 @@ footer {
 </nav>
 
 <header class="hero">
-  <div class="hero-label">Independent Design Studio</div>
 
-  <h1>Designing ideas<br>into <span>visuals.</span></h1>
+  <div class="hero-content">
+    <div class="hero-label">Independent Design Studio</div>
 
-  <p class="hero-description">
-    Creative design for brands, businesses, and ideas.
-    Bringing concepts to life through thoughtful graphic
-    design and embroidery artwork.
-  </p>
+    <h1>Designing ideas<br>into <span>visuals.</span></h1>
 
-  <div class="hero-actions">
-    <a href="#portofolio" class="button">Explore Portofolio ↗</a>
-    <a href="#contact" class="button button-outline">Let's Talk</a>
+    <p class="hero-description">
+      Creative design for brands, businesses, and ideas.
+      Bringing concepts to life through thoughtful graphic
+      design and embroidery artwork.
+    </p>
+
+    <div class="hero-actions">
+      <a href="#portofolio" class="button">Explore Portofolio ↗</a>
+      <a href="#contact" class="button button-outline">Let's Talk</a>
+    </div>
   </div>
 
   <div class="hero-image">
     <img
-      src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1800&q=85"
-      alt="Creative workspace with design materials">
+      src="images/hero-design.png"
+      alt="Creative design studio visual">
   </div>
+
 </header>
 
 </div>
@@ -830,8 +846,6 @@ footer {
       <div class="skill-tags">
         <span>CorelDRAW</span>
         <span>Wilcom EmbroideryStudio</span>
-        <span>Adobe Photoshop</span>
-        <span>Adobe Illustrator</span>
       </div>
     </div>
 
